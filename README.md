@@ -1,16 +1,25 @@
-## Hi there 👋
+# Dantes Descent Digital
 
-<!--
-**DantesDescentDigital/DantesDescentDigital** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎮 Independent Unity Game Development Studio
 
-Here are some ideas to get you started:
+Dantes Descent Digital is an independent studio focused on creating and collaborating on interactive experiences built with Unity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 What we do
+- Gameplay systems & mechanics
+- Unity tools and architecture
+- Prototyping and technical design
+- Freelance and contract development
+
+## 🕹️ Current Focus
+- Indie game development
+- Freelance Unity development
+- Systems-driven gameplay
+
+## 🤝 Work With Us
+We offer milestone-based freelance development services.
+
+📩 Contact: dantesdescentdigital@gmail.com  
+🐙 GitHub: https://github.com/DantesDescentDigital
+
+## 📜 Credits
+Game development services by Dantes Descent Digital.
